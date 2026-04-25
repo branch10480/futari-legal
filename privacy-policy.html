@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - Futari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>プライバシーポリシー</h1>
+    <p class="meta">アプリ名: Futari（ふたり） / 開発者: branch10480 / 施行日: 2026年4月26日</p>
+
+    <h2>1. はじめに</h2>
+    <p>本プライバシーポリシーは、iOSアプリ「Futari（ふたり）」（以下「本アプリ」）における個人情報の取り扱いについて説明します。本アプリをご利用いただくことで、本ポリシーに同意いただいたものとみなします。</p>
+    <p>本アプリは、現金で立て替えた家計支出を月次精算するためのアプリです。すべての処理は端末内で完結し、開発者が管理するサーバーへのデータ送信は一切行いません。</p>
+
+    <h2>2. 収集するデータ</h2>
+    <p>本アプリは、開発者によるユーザーデータの収集を行いません。以下のデータはすべて端末内、または Apple が管理する iCloud Private Database 内でのみ取り扱われます。</p>
+
+    <h3>2.1 レシート画像</h3>
+    <ul>
+      <li><strong>目的</strong>: レシートの記録と OCR 処理</li>
+      <li><strong>詳細</strong>: 端末のカメラで撮影されたレシート画像は、端末のローカルストレージに保存されます。OCR（光学文字認識）は Apple Vision フレームワークを用いて完全にオンデバイスで実行されます。画像が外部サーバーへ送信されることはありません。</li>
+      <li><strong>ユーザーとの紐付け</strong>: なし</li>
+      <li><strong>トラッキング</strong>: なし</li>
+    </ul>
+
+    <h3>2.2 家計データ（明細・カテゴリ・精算情報）</h3>
+    <ul>
+      <li><strong>目的</strong>: 家計支出の記録と月次精算機能の提供</li>
+      <li><strong>詳細</strong>: ユーザーが登録した支出明細、カテゴリ、精算情報は、端末内の SwiftData に保存されます。iCloud 同期を有効にしている場合は、Apple の iCloud Private Database (CloudKit) にも保存され、同じ Apple ID の端末間で自動同期されます。開発者が管理するサーバーへの送信は行いません。</li>
+      <li><strong>ユーザーとの紐付け</strong>: なし</li>
+      <li><strong>トラッキング</strong>: なし</li>
+    </ul>
+
+    <h3>2.3 自然言語クエリ（チャット入力）</h3>
+    <ul>
+      <li><strong>目的</strong>: 「今月精算して」などの自然言語クエリへの応答</li>
+      <li><strong>詳細</strong>: ユーザーが入力したテキストは、Apple Foundation Models によって完全にオンデバイスで処理されます。入力テキスト・LLM の出力ともに外部サーバーへ送信されることはありません。</li>
+      <li><strong>ユーザーとの紐付け</strong>: なし</li>
+      <li><strong>トラッキング</strong>: なし</li>
+    </ul>
+
+    <h3>2.4 生体認証情報</h3>
+    <ul>
+      <li><strong>目的</strong>: アプリ起動時のロック解除（Face ID / Touch ID）</li>
+      <li><strong>詳細</strong>: 生体認証は Apple の LocalAuthentication フレームワークを通じて実行され、生体情報は Apple の Secure Enclave 内でのみ取り扱われます。本アプリおよび開発者が生体情報そのものにアクセスすることはありません。</li>
+      <li><strong>ユーザーとの紐付け</strong>: なし</li>
+      <li><strong>トラッキング</strong>: なし</li>
+    </ul>
+
+    <h2>3. データの保存</h2>
+    <p>家計データ・レシート画像はすべて端末の SwiftData およびローカルファイルシステムに保存されます。iCloud 同期が有効な場合、Apple の iCloud Private Database (CloudKit) にも自動的に保存されます。</p>
+    <p>開発者が管理するサーバーには、本アプリのいかなるデータも保存されません。</p>
+
+    <h2>4. 第三者へのデータ提供</h2>
+    <p>本アプリは、ユーザーデータを第三者に提供・販売することはありません。</p>
+    <p>本アプリが利用する Apple のフレームワーク（iCloud / CloudKit、Vision、Foundation Models、LocalAuthentication）は、いずれも Apple のプライバシーポリシーに従って運用されます。詳細は <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple のプライバシーポリシー</a>をご確認ください。</p>
+    <p>本アプリは、広告 SDK・トラッキング SDK・解析 SDK を一切組み込んでいません。</p>
+
+    <h2>5. データの削除</h2>
+    <p>本アプリ内の各画面から、レシート・明細・精算情報を個別に削除できます。</p>
+    <p>本アプリをデバイスから削除した場合、端末に保存されたすべてのデータが削除されます。iCloud 上のデータを削除するには、「設定」&gt;「Apple ID」&gt;「iCloud」&gt;「ストレージを管理」&gt;「Futari」から削除できます。</p>
+
+    <h2>6. 子どものプライバシー</h2>
+    <p>本アプリは13歳未満のお子様を対象としていません。13歳未満のお子様の個人情報を意図的に収集することはありません。</p>
+
+    <h2>7. ポリシーの変更</h2>
+    <p>本ポリシーを変更する場合は、本ページ上で更新内容を告知します。重要な変更がある場合は施行日を更新します。</p>
+
+    <h2>8. お問い合わせ</h2>
+    <p>本ポリシーに関するご質問は、以下のメールアドレスまでご連絡ください。</p>
+    <p>📧 <a href="mailto:toshiharu.imaeda@gmail.com">toshiharu.imaeda@gmail.com</a></p>
+
+    <footer>
+      <p>&copy; 2026 branch10480. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
